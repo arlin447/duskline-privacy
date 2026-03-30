@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duskline — Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0f1117; color: #e0e0e0; line-height: 1.7; }
+    .container { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+    .logo { font-size: 28px; font-weight: 700; color: #FFB347; margin-bottom: 8px; }
+    .subtitle { color: #888; font-size: 14px; margin-bottom: 48px; }
+    h1 { font-size: 22px; font-weight: 600; color: white; margin-bottom: 8px; }
+    .updated { color: #666; font-size: 13px; margin-bottom: 40px; }
+    h2 { font-size: 16px; font-weight: 600; color: #FFB347; margin: 32px 0 12px; }
+    p { color: #b0b0b0; margin-bottom: 16px; font-size: 15px; }
+    ul { color: #b0b0b0; margin: 0 0 16px 20px; font-size: 15px; }
+    li { margin-bottom: 8px; }
+    a { color: #FFB347; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .divider { border: none; border-top: 1px solid #222; margin: 40px 0; }
+    .footer { color: #555; font-size: 13px; text-align: center; margin-top: 48px; }
+    .lang-switch { display: flex; gap: 12px; margin-bottom: 40px; }
+    .lang-btn { padding: 6px 16px; border-radius: 20px; border: 1px solid #333; background: transparent; color: #888; cursor: pointer; font-size: 13px; }
+    .lang-btn.active { border-color: #FFB347; color: #FFB347; background: rgba(255,179,71,0.1); }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="logo">Duskline</div>
+  <div class="subtitle">Solar calculation + topographic relief for photographers</div>
+
+  <div class="lang-switch">
+    <button class="lang-btn active" onclick="showLang('en')">🇬🇧 English</button>
+    <button class="lang-btn" onclick="showLang('fr')">🇫🇷 Français</button>
+  </div>
+
+  <!-- ENGLISH -->
+  <div id="lang-en">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: March 2026</p>
+
+    <p>This Privacy Policy describes how Duskline ("we", "our", or "the app") handles your information when you use our mobile application.</p>
+
+    <h2>1. Information We Collect</h2>
+    <p>Duskline collects the following information to provide its core features:</p>
+    <ul>
+      <li><strong>Location data (GPS)</strong> — Used to calculate sunset and sunrise times, solar direction, and topographic relief for your current position or any position you select on the map. Location data is processed locally on your device and is never transmitted to our servers.</li>
+      <li><strong>Saved spots</strong> — Spots you save are stored locally on your device using AsyncStorage. This data never leaves your device.</li>
+      <li><strong>App preferences</strong> — Settings such as language, display mode, and offline banner preferences are stored locally on your device.</li>
+    </ul>
+
+    <h2>2. Third-Party Services</h2>
+    <p>Duskline uses the following third-party services:</p>
+    <ul>
+      <li><strong>Mapbox</strong> — Provides map tiles, satellite imagery, and 3D terrain rendering. When you use the map, your approximate location may be sent to Mapbox to load the appropriate map tiles. Mapbox's privacy policy is available at <a href="https://www.mapbox.com/legal/privacy" target="_blank">mapbox.com/legal/privacy</a>.</li>
+      <li><strong>Open-Elevation API</strong> — Used to retrieve elevation data for topographic calculations. Coordinates along the solar direction line are sent to this API. No personal information is transmitted.</li>
+      <li><strong>Open-Meteo</strong> — Used as a fallback elevation data source if Open-Elevation is unavailable. No personal information is transmitted.</li>
+    </ul>
+
+    <h2>3. Data We Do NOT Collect</h2>
+    <ul>
+      <li>We do not collect your name, email address, or any personally identifiable information.</li>
+      <li>We do not use analytics or tracking services.</li>
+      <li>We do not display advertisements.</li>
+      <li>We do not sell or share your data with third parties beyond the services listed above.</li>
+      <li>We do not store any data on our own servers.</li>
+    </ul>
+
+    <h2>4. Location Permission</h2>
+    <p>Duskline requests access to your device's location ("Foreground Location") to center the map on your position and calculate solar information for your location. You can deny this permission and manually select any location on the map instead.</p>
+
+    <h2>5. Offline Data</h2>
+    <p>When you download offline map areas, map tiles are stored locally on your device by Mapbox's SDK. This data is managed entirely by Mapbox and can be deleted from within the app's settings.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Duskline is not directed at children under the age of 13. We do not knowingly collect personal information from children.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated date.</p>
+
+    <h2>8. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:contact@duskline.app">contact@duskline.app</a></p>
+  </div>
+
+  <!-- FRANÇAIS -->
+  <div id="lang-fr" style="display:none">
+    <h1>Politique de confidentialité</h1>
+    <p class="updated">Dernière mise à jour : mars 2026</p>
+
+    <p>Cette politique de confidentialité décrit comment Duskline ("nous", "notre", ou "l'application") traite vos informations lorsque vous utilisez notre application mobile.</p>
+
+    <h2>1. Informations collectées</h2>
+    <p>Duskline collecte les informations suivantes pour fournir ses fonctionnalités principales :</p>
+    <ul>
+      <li><strong>Données de localisation (GPS)</strong> — Utilisées pour calculer les heures de lever et coucher du soleil, la direction solaire et le relief topographique pour votre position actuelle ou toute position sélectionnée sur la carte. Les données de localisation sont traitées localement sur votre appareil et ne sont jamais transmises à nos serveurs.</li>
+      <li><strong>Spots sauvegardés</strong> — Les spots que vous sauvegardez sont stockés localement sur votre appareil. Ces données ne quittent jamais votre appareil.</li>
+      <li><strong>Préférences de l'application</strong> — Les paramètres tels que la langue, le mode d'affichage et les préférences sont stockés localement sur votre appareil.</li>
+    </ul>
+
+    <h2>2. Services tiers</h2>
+    <p>Duskline utilise les services tiers suivants :</p>
+    <ul>
+      <li><strong>Mapbox</strong> — Fournit les tuiles de carte, l'imagerie satellite et le rendu du terrain 3D. Votre position approximative peut être envoyée à Mapbox pour charger les tuiles appropriées. La politique de confidentialité de Mapbox est disponible sur <a href="https://www.mapbox.com/legal/privacy" target="_blank">mapbox.com/legal/privacy</a>.</li>
+      <li><strong>API Open-Elevation</strong> — Utilisée pour récupérer les données d'altitude pour les calculs topographiques. Les coordonnées le long de la ligne solaire sont envoyées à cette API. Aucune information personnelle n'est transmise.</li>
+      <li><strong>Open-Meteo</strong> — Utilisé comme source de données d'altitude de secours. Aucune information personnelle n'est transmise.</li>
+    </ul>
+
+    <h2>3. Données que nous ne collectons PAS</h2>
+    <ul>
+      <li>Nous ne collectons pas votre nom, adresse e-mail ou toute information personnellement identifiable.</li>
+      <li>Nous n'utilisons pas de services d'analyse ou de suivi.</li>
+      <li>Nous n'affichons pas de publicités.</li>
+      <li>Nous ne vendons pas ni ne partageons vos données avec des tiers au-delà des services listés ci-dessus.</li>
+      <li>Nous ne stockons aucune donnée sur nos propres serveurs.</li>
+    </ul>
+
+    <h2>4. Permission de localisation</h2>
+    <p>Duskline demande l'accès à la localisation de votre appareil pour centrer la carte sur votre position et calculer les informations solaires. Vous pouvez refuser cette permission et sélectionner manuellement n'importe quelle position sur la carte.</p>
+
+    <h2>5. Données hors ligne</h2>
+    <p>Lorsque vous téléchargez des zones de carte hors ligne, les tuiles sont stockées localement sur votre appareil par le SDK Mapbox. Ces données peuvent être supprimées depuis les paramètres de l'application.</p>
+
+    <h2>6. Confidentialité des enfants</h2>
+    <p>Duskline n'est pas destiné aux enfants de moins de 13 ans. Nous ne collectons pas sciemment d'informations personnelles auprès d'enfants.</p>
+
+    <h2>7. Modifications de cette politique</h2>
+    <p>Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. Toute modification sera reflétée sur cette page avec une date de mise à jour.</p>
+
+    <h2>8. Contact</h2>
+    <p>Si vous avez des questions concernant cette politique de confidentialité, contactez-nous à : <a href="mailto:contact@duskline.app">contact@duskline.app</a></p>
+  </div>
+
+  <hr class="divider">
+  <p class="footer">© 2026 Duskline. All rights reserved.</p>
+</div>
+
+<script>
+function showLang(lang) {
+  document.getElementById('lang-en').style.display = lang === 'en' ? 'block' : 'none';
+  document.getElementById('lang-fr').style.display = lang === 'fr' ? 'block' : 'none';
+  document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
